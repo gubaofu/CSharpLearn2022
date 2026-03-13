@@ -1,0 +1,32 @@
+name: CI Build and Test
+
+# on: 触发条件（推送或 PR 到 main 分支）。
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    # runs-on: 运行环境（Linux、Windows、macOS 均支持 .NET）。
+    runs-on: windows-latest  # 也可用 windows-latest、ubuntu-latest 或 macos-latest
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+
+    - name: Setup .NET
+      uses: actions/setup-dotnet@v4
+      with:
+        dotnet-version: '8.0.x'  # 根据你项目使用的 .NET 版本调整
+
+    - name: Restore dependencies
+      run: dotnet restore
+
+    - name: Build
+      run: dotnet build --no-restore
+
+    - name: Run tests
+      # dotnet test: 自动发现并运行所有 xUnit/NUnit/MSTest 测试。
+      run: dotnet test --no-build --verbosity normal
