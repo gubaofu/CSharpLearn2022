@@ -1,0 +1,515 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A5D98281-5050-4AD3-82CD-748B44E9BFA8}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>CSharpLearn</RootNamespace>
+    <AssemblyName>CSharpLearn</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>\\ds1815\顾保府\publish\CSharpLearnGbf\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Unc</InstallFrom>
+    <UpdateEnabled>true</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <SupportUrl>https://blog.csdn.net/gubaofu</SupportUrl>
+    <ErrorReportUrl>https://blog.csdn.net/gubaofu</ErrorReportUrl>
+    <ProductName>gubaofu_product</ProductName>
+    <PublisherName>guboafu_Publisher</PublisherName>
+    <SuiteName>gubaofu_Suite</SuiteName>
+    <CreateWebPageOnPublish>true</CreateWebPageOnPublish>
+    <WebPage>publish.htm</WebPage>
+    <ApplicationRevision>2</ApplicationRevision>
+    <ApplicationVersion>1.2.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>1</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <LangVersion>7.3</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+    <LangVersion>7.3</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>true</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>A8BAD6C3F8E6FF83071839D80088974A968ABA81</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>CSharpLearn_3_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>LocalIntranet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>Properties\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>false</SignAssembly>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.4\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CardDeck.cs" />
+    <Compile Include="ClassData.cs" />
+    <Compile Include="ClassPublic.cs" />
+    <Compile Include="DesignMode\SingletonMode.cs" />
+    <Compile Include="FormCheckBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCheckBox.Designer.cs">
+      <DependentUpon>FormCheckBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormControl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormControl.Designer.cs">
+      <DependentUpon>FormControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCppDll.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCppDll.Designer.cs">
+      <DependentUpon>FormCppDll.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDataGridView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDataGridView.Designer.cs">
+      <DependentUpon>FormDataGridView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDraw.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDraw.Designer.cs">
+      <DependentUpon>FormDraw.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormEventHandle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormEventHandle.Designer.cs">
+      <DependentUpon>FormEventHandle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormFile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormFile.Designer.cs">
+      <DependentUpon>FormFile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormFontAndColor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormFontAndColor.Designer.cs">
+      <DependentUpon>FormFontAndColor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormGroupBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormGroupBox.Designer.cs">
+      <DependentUpon>FormGroupBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormImage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormImage.Designer.cs">
+      <DependentUpon>FormImage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormLabel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormLabel.Designer.cs">
+      <DependentUpon>FormLabel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormFileLarge.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormFileLarge.Designer.cs">
+      <DependentUpon>FormFileLarge.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormListBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormListBox.Designer.cs">
+      <DependentUpon>FormListBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormListView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormListView.Designer.cs">
+      <DependentUpon>FormListView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChild.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChild.Designer.cs">
+      <DependentUpon>FormChild.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMDI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMDI.Designer.cs">
+      <DependentUpon>FormMDI.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMDIChild.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMDIChild.Designer.cs">
+      <DependentUpon>FormMDIChild.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMenu.Designer.cs">
+      <DependentUpon>FormMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormProgressBar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProgressBar.Designer.cs">
+      <DependentUpon>FormProgressBar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormRadioButton.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormRadioButton.Designer.cs">
+      <DependentUpon>FormRadioButton.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormSpark.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormSpark.Designer.cs">
+      <DependentUpon>FormSpark.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormSystem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormSystem.Designer.cs">
+      <DependentUpon>FormSystem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormTabControl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormTabControl.Designer.cs">
+      <DependentUpon>FormTabControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormTextBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormTextBox.Designer.cs">
+      <DependentUpon>FormTextBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormUsrControl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormUsrControl.Designer.cs">
+      <DependentUpon>FormUsrControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormWndMsg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormWndMsg.Designer.cs">
+      <DependentUpon>FormWndMsg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Gbf_Lib\Gbf_CopyHelper.cs" />
+    <Compile Include="Gbf_Lib\Gbf_Exception.cs" />
+    <Compile Include="Gbf_Lib\Gbf_Time.cs" />
+    <Compile Include="Gbf_Lib\Log\Gbf_LogBase.cs" />
+    <Compile Include="Gbf_Lib\Log\Gbf_LogMultiThreads.cs" />
+    <Compile Include="Gbf_Lib\Log\Gbf_LogMultiThreads2.cs" />
+    <Compile Include="Gbf_Lib\Log\Gbf_LogPublic.cs" />
+    <Compile Include="Gbf_Lib\Gbf_Marshal.cs" />
+    <Compile Include="Gbf_Lib\Log\Gbf_Log2.cs" />
+    <Compile Include="Learn\LearnDelegate\LearnAction.cs" />
+    <Compile Include="Learn\LearnException.cs" />
+    <Compile Include="Gbf_Lib\Gbf_Debug.cs" />
+    <Compile Include="Gbf_Lib\Gbf_DrawSlots.cs" />
+    <Compile Include="Gbf_Lib\Gbf_Encryption.cs" />
+    <Compile Include="Gbf_Lib\Gbf_ErrCode.cs" />
+    <Compile Include="Gbf_Lib\Gbf_CheckCRC.cs" />
+    <Compile Include="Gbf_Lib\Gbf_Controls.cs" />
+    <Compile Include="Gbf_Lib\Gbf_DebugTime.cs" />
+    <Compile Include="Gbf_Lib\Gbf_Directory.cs" />
+    <Compile Include="Gbf_Lib\Gbf_Draw.cs" />
+    <Compile Include="Gbf_Lib\Gbf_File.cs" />
+    <Compile Include="Gbf_Lib\Gbf_Global.cs" />
+    <Compile Include="Gbf_Lib\Gbf_Image.cs" />
+    <Compile Include="Gbf_Lib\Gbf_Ini.cs" />
+    <Compile Include="Gbf_Lib\Gbf_MultiLanguage.cs" />
+    <Compile Include="Gbf_Lib\Gbf_OperatorPrecedence.cs" />
+    <Compile Include="Gbf_Lib\Gbf_registry.cs" />
+    <Compile Include="Gbf_Lib\Gbf_SelectRect.cs" />
+    <Compile Include="Gbf_Lib\Gbf_System.cs" />
+    <Compile Include="Gbf_Lib\Gbf_XmlLinq.cs" />
+    <Compile Include="Gbf_Lib\Gbf_XmlSerialization.cs" />
+    <Compile Include="ImportCppDll.cs" />
+    <Compile Include="IMyInterface.cs" />
+    <Compile Include="LearnLinq\GbfLinq.cs" />
+    <Compile Include="LearnLinq\GbfLinqComplexObjects.cs" />
+    <Compile Include="Learn\Learn1.cs" />
+    <Compile Include="Learn\LearnAttribute.cs" />
+    <Compile Include="Learn\LearnCollection.cs" />
+    <Compile Include="Learn\LearnDelayWait.cs" />
+    <Compile Include="Learn\LearnDelegate\LearnDelegate.cs" />
+    <Compile Include="Learn\LearnDelegate\LearnEvent.cs" />
+    <Compile Include="Learn\LearnExtension.cs" />
+    <Compile Include="Learn\LearnFile.cs" />
+    <Compile Include="Learn\LearnFileLarge.cs" />
+    <Compile Include="Learn\LearnGeneric.cs" />
+    <Compile Include="Learn\LearnIndexer.cs" />
+    <Compile Include="Learn\LearnIO\LearnCompress.cs" />
+    <Compile Include="Learn\LearnIO\LearnFileSystemWatcher.cs" />
+    <Compile Include="Learn\LearnIO\LearnIO.cs" />
+    <Compile Include="Learn\LearnLambda.cs" />
+    <Compile Include="Learn\LearnMarshal.cs" />
+    <Compile Include="Learn\LearnReflection.cs" />
+    <Compile Include="Learn\LearnSerialization\LearnBinaryFormatter.cs" />
+    <Compile Include="Learn\LearnSerialization\LearnSerialization.cs" />
+    <Compile Include="Learn\LearnString\LearnChar.cs" />
+    <Compile Include="Learn\LearnThread\LearnTask.cs" />
+    <Compile Include="Learn\LearnThread\LearnThread.cs" />
+    <Compile Include="Learn\LearnThread\LearnThreadVolatile.cs" />
+    <Compile Include="Learn\LearnThread\LearnThread_Async.cs" />
+    <Compile Include="Learn\LearnTimeDate.cs" />
+    <Compile Include="Gbf_Lib\Gbf_Xml.cs" />
+    <Compile Include="Gbf_Lib\Gbf_String.cs" />
+    <Compile Include="GlobalClass.cs" />
+    <Compile Include="Gbf_Lib\Log\Gbf_Log.cs" />
+    <Compile Include="Learn\LearnNull.cs" />
+    <Compile Include="Learn\LearnType.cs" />
+    <Compile Include="Learn\LearnTypeConvert.cs" />
+    <Compile Include="Model\ClassRoom.cs" />
+    <Compile Include="Model\Person.cs" />
+    <Compile Include="Model\Product.cs" />
+    <Compile Include="Model\Student.cs" />
+    <Compile Include="MyBase.cs" />
+    <Compile Include="MyClass.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PublicModel\Student.cs" />
+    <Compile Include="StructType.cs" />
+    <Compile Include="ThreadPoolLearn.cs" />
+    <EmbeddedResource Include="FormCheckBox.resx">
+      <DependentUpon>FormCheckBox.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormControl.resx">
+      <DependentUpon>FormControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormCppDll.resx">
+      <DependentUpon>FormCppDll.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDataGridView.resx">
+      <DependentUpon>FormDataGridView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDraw.resx">
+      <DependentUpon>FormDraw.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormEventHandle.resx">
+      <DependentUpon>FormEventHandle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormFile.resx">
+      <DependentUpon>FormFile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormFontAndColor.resx">
+      <DependentUpon>FormFontAndColor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormGroupBox.resx">
+      <DependentUpon>FormGroupBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormImage.resx">
+      <DependentUpon>FormImage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormLabel.resx">
+      <DependentUpon>FormLabel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormFileLarge.resx">
+      <DependentUpon>FormFileLarge.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormListBox.resx">
+      <DependentUpon>FormListBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormListView.resx">
+      <DependentUpon>FormListView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChild.resx">
+      <DependentUpon>FormChild.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMDI.resx">
+      <DependentUpon>FormMDI.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMDIChild.resx">
+      <DependentUpon>FormMDIChild.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMenu.resx">
+      <DependentUpon>FormMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgressBar.resx">
+      <DependentUpon>FormProgressBar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormRadioButton.resx">
+      <DependentUpon>FormRadioButton.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormSpark.resx">
+      <DependentUpon>FormSpark.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormSystem.resx">
+      <DependentUpon>FormSystem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTabControl.resx">
+      <DependentUpon>FormTabControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTextBox.resx">
+      <DependentUpon>FormTextBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormUsrControl.resx">
+      <DependentUpon>FormUsrControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormWndMsg.resx">
+      <DependentUpon>FormWndMsg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="app.config" />
+    <None Include="CSharpLearn_1_TemporaryKey.pfx" />
+    <None Include="CSharpLearn_2_TemporaryKey.pfx" />
+    <None Include="CSharpLearn_3_TemporaryKey.pfx" />
+    <None Include="CSharpLearn_TemporaryKey.pfx" />
+    <None Include="packages.config" />
+    <None Include="Properties\app.manifest" />
+    <None Include="Properties\DataSources\CSharpLearn.PublicModel.Student.datasource" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Folder 16x16.ICO" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Folder32x32.ICO" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Text 16x16.ICO" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Text 32x32.ICO" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\copy.Image.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cut.Image.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\new.Image.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\open.Image.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\paste.Image.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\print.Image.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\printPreview.Image.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\save.Image.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.6.1">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.6.1 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="..\..\x64\Debug\CPPDLL.dll">
+      <Link>Dlls\CPPDLL.dll</Link>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="XMLFile1.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Learn\LearnDebug\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

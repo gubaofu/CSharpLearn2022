@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+    <GenerateDocumentationFile>True</GenerateDocumentationFile>
+    <Authors>gbf</Authors>
+    <Version>1.2.3</Version>
+    <PackageVersion>1.2.2-Beta</PackageVersion>
+    <PackageTags>gbf Card, describes a single card</PackageTags>
+  </PropertyGroup>
+
+</Project>

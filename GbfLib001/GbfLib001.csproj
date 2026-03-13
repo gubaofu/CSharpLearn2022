@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- 必填：包 ID（全局唯一，一旦发布无法更改。建议用公司/用户名前缀） -->
+    <PackageId>GbfCompany.GbfLib001</PackageId>
+    <!-- 必填：版本号（语义化版本，如 1.0.0） -->
+    <Version>1.2.3</Version>
+    <!-- 必填：作者 -->
+    <Authors>gubaofu</Authors>
+    <!-- 必填：包描述 -->
+    <Description>Gbf test package libaray.</Description>
+    <!-- 可选但强烈建议 -->
+    <PackageProjectUrl>https://github.com/gubaofu/CSharpLearnWpf</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/gubaofu/CSharpLearnWpf</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageTags>greeter;hello;demo</PackageTags>
+    <!-- 构建时自动生成 .nupkg -->
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    
+    <!-- 项目其他配置 -->
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Title>GbfLib001_Title</Title>
+    <Company>GbfCompany</Company>
+    <PackageReadmeFile>Readme.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Update="Readme.md">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+</Project>
